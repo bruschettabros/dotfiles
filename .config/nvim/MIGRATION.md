@@ -53,7 +53,7 @@ Press `<leader>` and wait to browse everything, or `<leader>sk` to search keymap
 | Branches | `<leader>gb` | lazygit, branches panel (`<leader>gb` is blame line now) |
 | File History | `<leader>gh` | `<leader>gH` (diffview), `<leader>gf` (picker) |
 | Diff / Merge conflicts | — | `<leader>gv` open, `<leader>gV` close |
-| Annotate (blame) | `<leader>aa` | always shown inline (git-blame.nvim), `<leader>gB` browse |
+| Annotate (blame) | `<leader>aa` | always shown inline (gitsigns, `:Gitsigns toggle_current_line_blame`), `<leader>gB` browse |
 | Rollback Changed Lines | `<leader>rl` | **same**, or `<leader>ghr` |
 | Run git / make command | `<leader>g-` / `<leader>m-` | **same** |
 

@@ -34,30 +34,6 @@ return {
       ["COMMAND"] = { icon = "󰘳", color = colors.yellow },
     }
 
-    -- Animated separator component
-    local function animated_separator()
-      local frames = {
-        "▒░▓▒░",
-        "░▒░▓▒",
-        "▓▒░▒░",
-        "▒▓▒░▒",
-        "▒░▓▒v",
-        "░▒░vi",
-        "▓▒vim",
-        "▒vim▒",
-        "▒░▓▒░",
-        "░▒󰌽▓▒",
-        "▓▒░▒░",
-        "▒▓󰊢░▒",
-      }
-
-      local ms = vim.loop.hrtime() / 1000000
-      local tick = math.random(1, 20) * 10
-
-      local frame = frames[math.floor(ms / tick) % #frames + 1]
-      return frame
-    end
-
     local function get_lsp_clients()
       local clients = vim.lsp.get_clients({ bufnr = 0 }) or {}
       if #clients == 0 then
@@ -309,7 +285,7 @@ return {
       tabline = {},
       winbar = {},
       inactive_winbar = {},
-      extensions = { "fugitive", "nvim-tree", "lazy", "mason" },
+      extensions = { "lazy", "mason" },
     }
   end,
 }

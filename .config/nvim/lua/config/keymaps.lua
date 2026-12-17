@@ -5,21 +5,11 @@
 local keymap = vim.keymap
 local opts = { noremap = true, silent = true }
 
--- Better window navigation
-keymap.set("n", "<C-h>", "<C-w>h", opts) -- Left window
-keymap.set("n", "<C-j>", "<C-w>j", opts) -- Down window
-keymap.set("n", "<C-k>", "<C-w>k", opts) -- Up window
-keymap.set("n", "<C-l>", "<C-w>l", opts) -- Right window
-
 -- Resize with arrows
 keymap.set("n", "<C-Up>", ":resize -2<CR>", opts) -- Decrease height
 keymap.set("n", "<C-Down>", ":resize +2<CR>", opts) -- Increase height
 keymap.set("n", "<C-Left>", ":vertical resize -2<CR>", opts) -- Decrease width
 keymap.set("n", "<C-Right>", ":vertical resize +2<CR>", opts) -- Increase width
-
--- Better indenting
-keymap.set("v", "<", "<gv", opts) -- Stay in indent mode when indenting left
-keymap.set("v", ">", ">gv", opts) -- Stay in indent mode when indenting right
 
 -- Move text up and down
 keymap.set("v", "J", ":m '>+1<CR>gv=gv", opts) -- Move selected text down
@@ -34,10 +24,6 @@ keymap.set("n", "<C-d>", "<C-d>zz", opts) -- Half page down and center
 keymap.set("n", "<C-u>", "<C-u>zz", opts) -- Half page up and center
 keymap.set("n", "n", "nzzzv", opts) -- Next search result and center
 keymap.set("n", "N", "Nzzzv", opts) -- Previous search result and center
-
--- Quick splits
-keymap.set("n", "<leader>-", ":split<CR>", { desc = "Split horizontal" }) -- Split horizontal
-keymap.set("n", "<leader>|", ":vsplit<CR>", { desc = "Split vertical" }) -- Split vertical
 
 -- Terminal mode: no global mappings here. Snacks terminals (incl. Claude Code) already get
 -- <Esc><Esc> for normal mode and <C-hjkl> window nav; a global <Esc>/<C-k>/<C-l> would

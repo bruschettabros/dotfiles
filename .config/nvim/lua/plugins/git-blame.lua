@@ -1,12 +1,8 @@
+-- inline blame on the current line, from gitsigns (already part of LazyVim)
 return {
-  "f-person/git-blame.nvim",
-  event = "VeryLazy",
+  "lewis6991/gitsigns.nvim",
   opts = {
-    -- your configuration comes here
-    enabled = true,
-    -- message_template = " <summary> • <date> • <author> • <<sha>>",
-    message_template = "<author> • <date> • (<summary>) ",
-    date_format = "%r",
-    virtual_text_column = 1,
+    current_line_blame = true,
+    current_line_blame_formatter = "<author> • <author_time:%R> • (<summary>) ",
   },
 }
